@@ -1,0 +1,24 @@
+[
+  {
+    "id": "c",
+    "name": "C语言",
+    "bank": "c-language.json",
+    "types": [
+      "single",
+      "correction",
+      "multiple"
+    ],
+    "showTotal": false
+  },
+  {
+    "id": "theory",
+    "name": "习近平新时代中国特色社会主义理论",
+    "bank": "theory.json",
+    "types": [
+      "single",
+      "multiple",
+      "judge",
+      "fill"
+    ]
+  }
+]

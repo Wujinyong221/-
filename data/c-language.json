@@ -1,0 +1,3802 @@
+[
+  {
+    "id": "c-single-001",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪一项是正确的C语言变量声明？",
+    "options": {
+      "A": "int 1variable;",
+      "B": "int variable_1;",
+      "C": "int variable 1;",
+      "D": "int #variable;"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-002",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，输出一条消息的正确语法是什么？",
+    "options": {
+      "A": "System.out.println('Hello World');",
+      "B": "printf('Hello World');",
+      "C": "echo 'Hello World';",
+      "D": "Console.WriteLine('Hello World');"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-003",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，输出浮点数的正确格式说明符是什么？",
+    "options": {
+      "A": "%d",
+      "B": "%c",
+      "C": "%f",
+      "D": "%s"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-004",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码段的输出是什么？\nint x = 5; printf('%d', x++);",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "未定义行为"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-005",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪种数据类型可以存储字符？",
+    "options": {
+      "A": "int",
+      "B": "char",
+      "C": "float",
+      "D": "double"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-006",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？ printf('%d', 10 < 5);",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "10",
+      "D": "错误"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-007",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，哪个运算符用于访问指针指向的值？",
+    "options": {
+      "A": "&",
+      "B": "*",
+      "C": "@",
+      "D": "%"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-008",
+    "subject": "C语言",
+    "type": "single",
+    "question": "C语言中，return 语句的作用是什么？",
+    "options": {
+      "A": "将控制权返回给操作系统",
+      "B": "退出程序",
+      "C": "将控制权返回给调用函数",
+      "D": "从函数返回一个值"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-009",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，continue 语句的作用是什么？",
+    "options": {
+      "A": "终止程序",
+      "B": "跳过当前循环迭代，继续下一次迭代",
+      "C": "退出循环",
+      "D": "跳到函数末尾"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-010",
+    "subject": "C语言",
+    "type": "single",
+    "question": "使用 malloc() 和 free() 函数需要包含哪个头文件？",
+    "options": {
+      "A": "stdio.h",
+      "B": "stdlib.h",
+      "C": "math.h",
+      "D": "string.h"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-011",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，如何声明一个指向整数的指针？",
+    "options": {
+      "A": "int p;",
+      "B": "int *p;",
+      "C": "*int p;",
+      "D": "p int*;"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-012",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？ printf('%d', 9 % 4);",
+    "options": {
+      "A": "0",
+      "B": "2",
+      "C": "1",
+      "D": "9"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-013",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪一项正确表示C语言中的三元运算符？",
+    "options": {
+      "A": "if (条件) { ... } else { ... }",
+      "B": "switch (条件) { ... }",
+      "C": "条件? 表达式1 : 表达式2;",
+      "D": "while (条件) { ... }"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-014",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？ printf('%d', sizeof(char));",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "4",
+      "D": "8"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-015",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪种循环结构保证至少执行一次？",
+    "options": {
+      "A": "for",
+      "B": "while",
+      "C": "do-while",
+      "D": "以上都不是"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-016",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，如何注释单行代码？",
+    "options": {
+      "A": "/* 这是注释 */",
+      "B": "// 这是注释",
+      "C": "<!-- 这是注释 -->",
+      "D": "# 这是注释"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-017",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，数组的第一个元素的索引是什么？",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "-1",
+      "D": "取决于数组"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-018",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪一项是声明不返回值的函数的正确方法？",
+    "options": {
+      "A": "void function();",
+      "B": "int function();",
+      "C": "function();",
+      "D": "return function();"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-019",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪一项是正确表示NULL指针的方式？",
+    "options": {
+      "A": "0",
+      "B": "(void *) 0",
+      "C": "NULL",
+      "D": "以上都正确"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-020",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪一项不是C语言中的有效存储类说明符？",
+    "options": {
+      "A": "auto",
+      "B": "extern",
+      "C": "public",
+      "D": "static"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-021",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪一个标识符是合法的？",
+    "options": {
+      "A": "int",
+      "B": "123abc",
+      "C": "_abc123",
+      "D": "float"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-022",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，sizeof(int) 的返回值通常是：",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "4",
+      "D": "8"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-023",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列语句中，表示整型常量的是：",
+    "options": {
+      "A": "12.0",
+      "B": "012",
+      "C": "0x12",
+      "D": "'12'"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-024",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，以下哪个不是基本数据类型？",
+    "options": {
+      "A": "int",
+      "B": "float",
+      "C": "string",
+      "D": "char"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-025",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列关于C语言的描述错误的是：",
+    "options": {
+      "A": "C语言是面向过程的编程语言",
+      "B": "C语言支持指针操作",
+      "C": "C语言不支持函数",
+      "D": "C语言支持结构体"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-026",
+    "subject": "C语言",
+    "type": "single",
+    "question": "表达式 5 + 2 * 3 的计算结果是：",
+    "options": {
+      "A": "21",
+      "B": "13",
+      "C": "11",
+      "D": "7"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-027",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列关于for循环的描述正确的是：",
+    "options": {
+      "A": "for循环中初始化部分必须是赋值语句",
+      "B": "for循环的判断条件必须是小于号",
+      "C": "for循环的循环体必须是大括号",
+      "D": "for循环可以没有更新表达式"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-028",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，main()函数的返回类型是：",
+    "options": {
+      "A": "void",
+      "B": "int",
+      "C": "char",
+      "D": "float"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-029",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列关于指针的描述错误的是：",
+    "options": {
+      "A": "指针变量可以存储地址",
+      "B": "指针变量可以直接存储整数",
+      "C": "指针可以指向任何数据类型",
+      "D": "指针可以与数组结合使用"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-030",
+    "subject": "C语言",
+    "type": "single",
+    "question": "printf(\"%d\", 'A');的输出结果是：",
+    "options": {
+      "A": "A",
+      "B": "'A'",
+      "C": "65",
+      "D": "编译错误"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-031",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，NULL通常表示：",
+    "options": {
+      "A": "空字符串",
+      "B": "空指针",
+      "C": "零",
+      "D": "未定义"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-032",
+    "subject": "C语言",
+    "type": "single",
+    "question": "使用下面哪个函数可以求出字符串的长度？",
+    "options": {
+      "A": "strlen",
+      "B": "strcpy",
+      "C": "strcat",
+      "D": "strcmp"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-033",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面哪个关键字用于定义常量？",
+    "options": {
+      "A": "const",
+      "B": "static",
+      "C": "auto",
+      "D": "extern"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-034",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列关于数组的描述正确的是：",
+    "options": {
+      "A": "数组中的元素可以是不同的数据类型",
+      "B": "数组的大小可以在运行时动态改变",
+      "C": "数组在内存中是连续存储的",
+      "D": "数组只能存储整数"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-035",
+    "subject": "C语言",
+    "type": "single",
+    "question": "函数中没有返回值的函数应定义为：",
+    "options": {
+      "A": "void",
+      "B": "int",
+      "C": "char",
+      "D": "float"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-036",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列选项中用于判断两个值是否相等的运算符是：",
+    "options": {
+      "A": "=",
+      "B": "==",
+      "C": "!=",
+      "D": "<="
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-037",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，运算符“%”用于：",
+    "options": {
+      "A": "取余数",
+      "B": "乘法运算",
+      "C": "逻辑或",
+      "D": "赋值运算"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-038",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面哪个函数用于将字符串转换为整数？",
+    "options": {
+      "A": "atoi",
+      "B": "atof",
+      "C": "strcat",
+      "D": "strlen"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-039",
+    "subject": "C语言",
+    "type": "single",
+    "question": "对结构体变量赋值的方法是：",
+    "options": {
+      "A": "使用结构体名称赋值",
+      "B": "直接赋值",
+      "C": "通过结构体指针赋值",
+      "D": "使用等号进行逐一成员赋值"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-040",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，下列哪个数据类型的大小最小？",
+    "options": {
+      "A": "int",
+      "B": "float",
+      "C": "double",
+      "D": "char"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-041",
+    "subject": "C语言",
+    "type": "single",
+    "question": "printf(\"%c\", 65); 的输出结果是：",
+    "options": {
+      "A": "65",
+      "B": "A",
+      "C": "'A'",
+      "D": "编译错误"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-042",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个运算符具有最高优先级？",
+    "options": {
+      "A": "&&",
+      "B": "||",
+      "C": "!",
+      "D": "=="
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-043",
+    "subject": "C语言",
+    "type": "single",
+    "question": "若 int x = 5; 则表达式 x++ + ++x 的值是：",
+    "options": {
+      "A": "11",
+      "B": "10",
+      "C": "12",
+      "D": "9"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-044",
+    "subject": "C语言",
+    "type": "single",
+    "question": "若 char s[] = \"Hello\"; 则 sizeof(s) 的值是：",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "7",
+      "D": "8"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-045",
+    "subject": "C语言",
+    "type": "single",
+    "question": "使用 scanf 函数读取字符串时，以下哪个格式说明符是正确的？",
+    "options": {
+      "A": "%d",
+      "B": "%f",
+      "C": "%s",
+      "D": "%c"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-046",
+    "subject": "C语言",
+    "type": "single",
+    "question": "函数参数传递方式为“值传递”的含义是：",
+    "options": {
+      "A": "直接传递变量的地址",
+      "B": "传递变量的副本",
+      "C": "传递变量的指针",
+      "D": "传递变量的内存大小"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-047",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个不是C语言的保留字？",
+    "options": {
+      "A": "switch",
+      "B": "goto",
+      "C": "default",
+      "D": "include"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-048",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在for循环中，条件表达式可以是：",
+    "options": {
+      "A": "数值表达式",
+      "B": "布尔表达式",
+      "C": "字符表达式",
+      "D": "以上均可"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-049",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint x = 10;\nprintf(\"%d\", x > 5 ? x : -x);",
+    "options": {
+      "A": "5",
+      "B": "-5",
+      "C": "10",
+      "D": "-10"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-050",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，定义数组的正确方法是：",
+    "options": {
+      "A": "int arr(10);",
+      "B": "int arr[10];",
+      "C": "arr[10] int;",
+      "D": "int arr{10};"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-051",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个运算符用于按位取反？",
+    "options": {
+      "A": "&",
+      "B": "|",
+      "C": "^",
+      "D": "~"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-052",
+    "subject": "C语言",
+    "type": "single",
+    "question": "int x = 5, y = 10; x += y; 执行后的 x 值为：",
+    "options": {
+      "A": "5",
+      "B": "10",
+      "C": "15",
+      "D": "50"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-053",
+    "subject": "C语言",
+    "type": "single",
+    "question": "如果要定义一个可以存储10个整数的数组，应该用：",
+    "options": {
+      "A": "int arr[10];",
+      "B": "int arr(10);",
+      "C": "int arr{10};",
+      "D": "arr[10] int;"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-054",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，以下哪个库函数用于动态分配内存？",
+    "options": {
+      "A": "malloc",
+      "B": "printf",
+      "C": "scanf",
+      "D": "strlen"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-055",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，fseek 函数用于：",
+    "options": {
+      "A": "关闭文件",
+      "B": "读取文件",
+      "C": "写入文件",
+      "D": "文件指针定位"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-056",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个变量声明是合法的？",
+    "options": {
+      "A": "int 2abc;",
+      "B": "int _abc;",
+      "C": "int a b;",
+      "D": "int abc$;"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-057",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个不是指针的合法操作？",
+    "options": {
+      "A": "*p = 10;",
+      "B": "p++;",
+      "C": "p = &x;",
+      "D": "p * p;"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-058",
+    "subject": "C语言",
+    "type": "single",
+    "question": "若 int x = 10, *p = &x;，则 *p 的值为：",
+    "options": {
+      "A": "x",
+      "B": "10",
+      "C": "*x",
+      "D": "&x"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-059",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下关于 struct 的描述错误的是：",
+    "options": {
+      "A": "结构体可以包含不同类型的成员",
+      "B": "结构体成员可以是数组",
+      "C": "结构体变量可以直接赋值给另一个结构体变量",
+      "D": "结构体的成员只能是整数类型"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-060",
+    "subject": "C语言",
+    "type": "single",
+    "question": "若 int a = 5, b = 10; printf(\"%d\", a && b); 的输出结果是：",
+    "options": {
+      "A": "5",
+      "B": "10",
+      "C": "1",
+      "D": "0"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-061",
+    "subject": "C语言",
+    "type": "single",
+    "question": "若 int a = 4, b = 6; printf(\"%d\", a | b); 的输出结果是：",
+    "options": {
+      "A": "0",
+      "B": "2",
+      "C": "4",
+      "D": "6"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-062",
+    "subject": "C语言",
+    "type": "single",
+    "question": "printf(\"%d\", sizeof(double)); 在大多数系统上会输出：",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "8",
+      "D": "10"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-063",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，#define PI 3.14 语句的作用是：",
+    "options": {
+      "A": "定义一个变量",
+      "B": "定义一个常量",
+      "C": "定义一个函数",
+      "D": "定义一个宏"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-064",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint a = 10;\nprintf(\"%d\", a++);",
+    "options": {
+      "A": "10",
+      "B": "11",
+      "C": "未定义",
+      "D": "编译错误"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-065",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，switch 语句的 case 标签后面可以是：",
+    "options": {
+      "A": "字符常量",
+      "B": "整数常量",
+      "C": "表达式",
+      "D": "A 和 B 都对"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-066",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个是正确的指针声明？",
+    "options": {
+      "A": "int ptr;",
+      "B": "int *ptr;",
+      "C": "*int ptr;",
+      "D": "int ptr*;"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-067",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面哪个函数用于动态分配数组的内存？",
+    "options": {
+      "A": "malloc",
+      "B": "calloc",
+      "C": "realloc",
+      "D": "free"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-068",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个运算符用于条件表达式？",
+    "options": {
+      "A": ":",
+      "B": ";",
+      "C": "?",
+      "D": "&&"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-069",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint x = 5;\nprintf(\"%d\", x > 10 ? x : x + 5);",
+    "options": {
+      "A": "5",
+      "B": "10",
+      "C": "15",
+      "D": "编译错误"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-070",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个不是常量类型？",
+    "options": {
+      "A": "字符常量",
+      "B": "整数常量",
+      "C": "字符串常量",
+      "D": "变量常量"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-071",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，scanf 函数返回的值是：",
+    "options": {
+      "A": "读取的字符数",
+      "B": "读取的整数值",
+      "C": "读取的浮点数值",
+      "D": "读取的变量数"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-072",
+    "subject": "C语言",
+    "type": "single",
+    "question": "int arr[10]; 数组中最后一个元素的索引是：",
+    "options": {
+      "A": "10",
+      "B": "9",
+      "C": "1",
+      "D": "0"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-073",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nchar ch = 'A';\nprintf(\"%d\", ch + 1);",
+    "options": {
+      "A": "A",
+      "B": "B",
+      "C": "66",
+      "D": "65"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-074",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列关于 static 变量的描述正确的是：",
+    "options": {
+      "A": "在函数调用结束后销毁",
+      "B": "在程序结束后销毁",
+      "C": "具有文件作用域",
+      "D": "在程序执行过程中一直存在"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-075",
+    "subject": "C语言",
+    "type": "single",
+    "question": "若 int x = 5; int *p = &x;，printf(\"%d\", *p); 的输出结果是：",
+    "options": {
+      "A": "x",
+      "B": "5",
+      "C": "*x",
+      "D": "&x"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-076",
+    "subject": "C语言",
+    "type": "single",
+    "question": "使用以下哪个库函数可以将字符串复制到另一个字符串变量中？",
+    "options": {
+      "A": "strcpy",
+      "B": "strlen",
+      "C": "strcat",
+      "D": "strcmp"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-077",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，逻辑运算符 && 和 || 的运算顺序是：",
+    "options": {
+      "A": "从右到左",
+      "B": "从左到右",
+      "C": "不确定",
+      "D": "无法使用在一起"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-078",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个不是有效的控制语句？",
+    "options": {
+      "A": "if",
+      "B": "switch",
+      "C": "repeat",
+      "D": "while"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-079",
+    "subject": "C语言",
+    "type": "single",
+    "question": "若 int a = 10, b = 20; printf(\"%d\", a < b ? a : b); 的输出结果是：",
+    "options": {
+      "A": "10",
+      "B": "20",
+      "C": "30",
+      "D": "编译错误"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-080",
+    "subject": "C语言",
+    "type": "single",
+    "question": "int arr[3] = {1, 2, 3}; 中 arr[1] 的值是：",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "编译错误"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-081",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，& 运算符用于：",
+    "options": {
+      "A": "按位与",
+      "B": "取地址",
+      "C": "按位或",
+      "D": "取值"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-082",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint a = 5, b = 10;\nprintf(\"%d\", a > b ? a : b);",
+    "options": {
+      "A": "5",
+      "B": "10",
+      "C": "15",
+      "D": "编译错误"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-083",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个是合法的C语言标识符？",
+    "options": {
+      "A": "2abc",
+      "B": "_abc123",
+      "C": "int",
+      "D": "double&"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-084",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint x = 5, y = 10;\nprintf(\"%d\", ++x * y);",
+    "options": {
+      "A": "50",
+      "B": "55",
+      "C": "60",
+      "D": "5"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-085",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列关于指针数组的描述正确的是：",
+    "options": {
+      "A": "数组中的每个元素都是指针",
+      "B": "数组的大小是固定的",
+      "C": "数组的元素可以是不同的数据类型",
+      "D": "数组不能存储指针"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-086",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，fopen 函数用于：",
+    "options": {
+      "A": "关闭文件",
+      "B": "打开文件",
+      "C": "写入文件",
+      "D": "读取文件"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-087",
+    "subject": "C语言",
+    "type": "single",
+    "question": "int x = 3, y = 5; printf(\"%d\", x > y && y > 4); 的输出是：",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "5",
+      "D": "3"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-088",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个函数用于计算两个字符串是否相等？",
+    "options": {
+      "A": "strcmp",
+      "B": "strlen",
+      "C": "strcpy",
+      "D": "strcat"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-089",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，以下哪个函数用于释放动态分配的内存？",
+    "options": {
+      "A": "malloc",
+      "B": "calloc",
+      "C": "free",
+      "D": "realloc"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-090",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列关于函数指针的描述错误的是：",
+    "options": {
+      "A": "函数指针可以指向函数",
+      "B": "函数指针的类型必须与所指向的函数的返回值类型一致",
+      "C": "函数指针可以存储整数",
+      "D": "函数指针可以通过间接调用调用函数"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-091",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，const 关键字用于：",
+    "options": {
+      "A": "定义变量",
+      "B": "定义常量",
+      "C": "定义数组",
+      "D": "定义函数"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-092",
+    "subject": "C语言",
+    "type": "single",
+    "question": "int a[5] = {1, 2, 3, 4, 5}; 中，a[0] 的值是：",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "5",
+      "D": "4"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-093",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项能够使指针指向动态分配的内存？",
+    "options": {
+      "A": "malloc",
+      "B": "realloc",
+      "C": "free",
+      "D": "A 和 B"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-094",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，#include <stdio.h> 的作用是：",
+    "options": {
+      "A": "引入系统输入输出头文件",
+      "B": "定义常量",
+      "C": "引入字符串操作函数",
+      "D": "引入数学库"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-095",
+    "subject": "C语言",
+    "type": "single",
+    "question": "int x = 10, y = 20; printf(\"%d\", x != y); 的输出是：",
+    "options": {
+      "A": "1",
+      "B": "0",
+      "C": "10",
+      "D": "20"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-096",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，char 数据类型的大小通常为：",
+    "options": {
+      "A": "1字节",
+      "B": "2字节",
+      "C": "4字节",
+      "D": "8字节"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-097",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\n\nint a = 5;\nprintf(\"%d\", a++);",
+    "options": {
+      "A": "6",
+      "B": "5",
+      "C": "0",
+      "D": "编译错误"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-098",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，函数可以没有返回值，这时应使用以下哪种类型声明函数？",
+    "options": {
+      "A": "void",
+      "B": "int",
+      "C": "char",
+      "D": "float"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-099",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\n\nint x = 5, y = 10; \nx = x + y;\nprintf(\"%d\", x);",
+    "options": {
+      "A": "15",
+      "B": "5",
+      "C": "10",
+      "D": "编译错误"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-100",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，&& 运算符的优先级和结合性是：",
+    "options": {
+      "A": "优先级最低，左结合",
+      "B": "优先级最低，右结合",
+      "C": "优先级较高，左结合",
+      "D": "优先级较高，右结合"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-101",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下关于void类型的描述正确的是：",
+    "options": {
+      "A": "void 类型用于表示函数没有返回值",
+      "B": "void 类型不能作为指针的类型",
+      "C": "void 类型用于表示指针的类型",
+      "D": "void 类型只能用于指针"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-102",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下关于enum类型的描述正确的是：",
+    "options": {
+      "A": "enum 用于定义常量集合",
+      "B": "enum 定义的变量只能取整型值",
+      "C": "enum 默认从0开始赋值",
+      "D": "enum 只能包含整数"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-103",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，struct 关键字用于定义：",
+    "options": {
+      "A": "函数",
+      "B": "结构体",
+      "C": "数组",
+      "D": "常量"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-104",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面哪个for循环是合法的？",
+    "options": {
+      "A": "for (int i = 0; i < 10; i++)",
+      "B": "for (int i = 0; i < 10)",
+      "C": "for (int i = 0; i++)",
+      "D": "for (int i = 0)"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-105",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个运算符用于按位异或？",
+    "options": {
+      "A": "&",
+      "B": "|",
+      "C": "^",
+      "D": "~"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-106",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面的代码会发生什么？\nint arr[3] = {1, 2, 3};\nprintf(\"%d\", arr[5]);",
+    "options": {
+      "A": "输出 0",
+      "B": "输出 3",
+      "C": "输出 垃圾值",
+      "D": "编译错误"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-107",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个函数用于将字符转换为整型数值？",
+    "options": {
+      "A": "atoi",
+      "B": "itoa",
+      "C": "strtoint",
+      "D": "intstr"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-108",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，使用continue语句时，程序会：",
+    "options": {
+      "A": "退出当前循环",
+      "B": "跳过当前循环的剩余部分，进入下一次循环",
+      "C": "退出整个程序",
+      "D": "跳过当前函数的执行"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-109",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪种情况下break语句不会被执行？",
+    "options": {
+      "A": "在switch语句中",
+      "B": "在while循环中",
+      "C": "在for循环中",
+      "D": "在if语句中"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-110",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个语句用于定义常量数组？",
+    "options": {
+      "A": "const int arr[5] = {1, 2, 3, 4, 5};",
+      "B": "int arr[] = {1, 2, 3, 4, 5};",
+      "C": "arr[5] = {1, 2, 3, 4, 5};",
+      "D": "int arr[10] = {1, 2, 3, 4, 5, };"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-111",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面哪个选项可以正确初始化一个二维数组？",
+    "options": {
+      "A": "int arr[3][2] = {{1, 2}, {3, 4}, {5, 6}};",
+      "B": "int arr[3, 2] = {1, 2, 3, 4, 5, 6};",
+      "C": "int arr[3][2] = 1, 2, 3, 4, 5, 6;",
+      "D": "int arr[2, 3] = {{1, 2}, {3, 4}, {5, 6}};"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-112",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个表达式计算的是x除以y的整数部分？",
+    "options": {
+      "A": "x / y",
+      "B": "x % y",
+      "C": "x / (int)y",
+      "D": "x - (x % y)"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-113",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码输出的是什么？\nint arr[] = {1, 2, 3, 4, 5};\nprintf(\"%d\", *(arr + 2));",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-114",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，fscanf 函数用于：",
+    "options": {
+      "A": "打印到文件",
+      "B": "从文件中读取格式化数据",
+      "C": "将字符串输出到标准输入",
+      "D": "从标准输入读取数据"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-115",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪项是C语言中的标准库函数？",
+    "options": {
+      "A": "scanf",
+      "B": "print()",
+      "C": "get_input()",
+      "D": "output()"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-116",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，数组名本质上是：",
+    "options": {
+      "A": "数组的首元素的地址",
+      "B": "数组的大小",
+      "C": "数组元素的总和",
+      "D": "数组的末尾元素的地址"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-117",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面关于malloc函数的描述正确的是：",
+    "options": {
+      "A": "malloc函数会初始化分配的内存",
+      "B": "malloc函数会返回一个指向分配内存的指针",
+      "C": "malloc函数必须指定内存的初始值",
+      "D": "malloc函数只分配内存，不返回指针"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-118",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，指针变量的初始值应为：",
+    "options": {
+      "A": "任何非零值",
+      "B": "数组的地址",
+      "C": "一个有效的内存地址",
+      "D": "NULL（空指针）"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-119",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面代码执行后x的值是多少？\nint x = 0; \nx++; \n++x;",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-120",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint a = 5;\nint b = 10;\nprintf(\"%d\", a & b);",
+    "options": {
+      "A": "0",
+      "B": "5",
+      "C": "10",
+      "D": "15"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-121",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码中，*ptr 是什么意思？\nint x = 10;\nint *ptr = &x;",
+    "options": {
+      "A": "ptr 是指向整数的指针",
+      "B": "*ptr 是指针 ptr 指向的整数值",
+      "C": "*ptr 是一个整数",
+      "D": "ptr 是一个整数变量"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-122",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面哪个不是合法的函数声明？",
+    "options": {
+      "A": "int func(int x, int y);",
+      "B": "void func();",
+      "C": "int func(int x);",
+      "D": "int func(x, y);"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-123",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪种操作符用于释放动态分配的内存？",
+    "options": {
+      "A": "malloc",
+      "B": "calloc",
+      "C": "realloc",
+      "D": "free"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-124",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面关于union类型的描述正确的是：",
+    "options": {
+      "A": "union中的所有成员共享同一内存",
+      "B": "union中的成员有独立的内存空间",
+      "C": "union的大小等于最大成员的大小",
+      "D": "A 和 C 都正确"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-125",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个指令用于退出当前函数并返回一个值？",
+    "options": {
+      "A": "exit()",
+      "B": "break()",
+      "C": "return",
+      "D": "continue"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-126",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个格式说明符用于打印一个字符变量？",
+    "options": {
+      "A": "%d",
+      "B": "%s",
+      "C": "%c",
+      "D": "%f"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-127",
+    "subject": "C语言",
+    "type": "single",
+    "question": "int x = 0, y = 0; printf(\"%d\", x++ + ++y); 的输出是：",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-128",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项正确表示数组的定义和初始化？",
+    "options": {
+      "A": "int arr[] = {1, 2, 3, 4, 5};",
+      "B": "int arr(5) = {1, 2, 3, 4, 5};",
+      "C": "arr[5] = {1, 2, 3, 4, 5};",
+      "D": "int arr(5);"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-129",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，int arr[] = {1, 2, 3, 4, 5}; 语句中数组的大小是：",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "编译错误"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-130",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项是C语言中的预处理指令？",
+    "options": {
+      "A": "#define",
+      "B": "int",
+      "C": "return",
+      "D": "while"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-131",
+    "subject": "C语言",
+    "type": "single",
+    "question": "sizeof 运算符的作用是：",
+    "options": {
+      "A": "计算一个变量的值",
+      "B": "计算一个变量的类型",
+      "C": "计算一个变量占用的内存大小",
+      "D": "返回一个指针的值"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-132",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint arr[3] = {1, 2, 3};\nprintf(\"%d\", arr[2]);",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "编译错误"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-133",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项不会导致数组越界？",
+    "options": {
+      "A": "int arr[5] = {1, 2, 3, 4, 5}; arr[5] = 10;",
+      "B": "int arr[5] = {1, 2, 3, 4, 5}; arr[4] = 10;",
+      "C": "int arr[5] = {1, 2, 3, 4, 5}; arr[-1] = 10;",
+      "D": "int arr[5] = {1, 2, 3, 4, 5}; arr[6] = 10;"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-134",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，以下哪个库函数用于求一个字符串的长度？",
+    "options": {
+      "A": "strcat",
+      "B": "strlen",
+      "C": "strcmp",
+      "D": "strcpy"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-135",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个操作符用于指针的解引用？",
+    "options": {
+      "A": "&",
+      "B": "*",
+      "C": "[]",
+      "D": "->"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-136",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪项不属于C语言的标准数据类型？",
+    "options": {
+      "A": "int",
+      "B": "char",
+      "C": "float",
+      "D": "longdouble"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-137",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个函数用于从文件中读取数据？",
+    "options": {
+      "A": "scanf",
+      "B": "fscanf",
+      "C": "printf",
+      "D": "fwrite"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-138",
+    "subject": "C语言",
+    "type": "single",
+    "question": "如果函数返回类型是void，则该函数：",
+    "options": {
+      "A": "必须有返回值",
+      "B": "不能有参数",
+      "C": "不能有返回值",
+      "D": "可以有返回值，但不推荐"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-139",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面哪个操作符用于按位与操作？",
+    "options": {
+      "A": "&",
+      "B": "|",
+      "C": "^",
+      "D": "~"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-140",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面哪项描述关于malloc函数是正确的？",
+    "options": {
+      "A": "malloc 会初始化分配的内存",
+      "B": "malloc 用于动态分配内存",
+      "C": "malloc 不需要指定内存的大小",
+      "D": "malloc 会将内存初始化为零"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-141",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个是合法的C语言数组初始化方式？",
+    "options": {
+      "A": "int arr[3] = {1, 2, 3};",
+      "B": "int arr[] = {1, 2, 3};",
+      "C": "int arr[5] = {1, 2};",
+      "D": "以上都对"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-142",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个运算符用于指针和整数相加？",
+    "options": {
+      "A": "*",
+      "B": "&",
+      "C": "+",
+      "D": "[]"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-143",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，以下哪个函数用于从标准输入流读取一个字符？",
+    "options": {
+      "A": "getchar()",
+      "B": "scanf()",
+      "C": "fgets()",
+      "D": "getch()"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-144",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个指令用于定义一个条件编译的宏？",
+    "options": {
+      "A": "#include",
+      "B": "#define",
+      "C": "#ifdef",
+      "D": "#if"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-145",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码段的输出是什么？\nint x = 5;\nint y = 3;\nprintf(\"%d\", x / y);",
+    "options": {
+      "A": "1.66",
+      "B": "1",
+      "C": "2",
+      "D": "0"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-146",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项可以正确声明一个指向函数的指针？",
+    "options": {
+      "A": "int *func();",
+      "B": "int (*func)(int, int);",
+      "C": "int func(int, int);",
+      "D": "void *func(int, int);"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-147",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码输出的是：\nint x = 5;\nprintf(\"%d\", ++x);",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "10",
+      "D": "1"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-148",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面哪个选项用于检查一个字符是否为字母？",
+    "options": {
+      "A": "isalpha()",
+      "B": "isdigit()",
+      "C": "isalpha_numeric()",
+      "D": "islower()"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-149",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列代码中，a++ 和 ++a 的区别是：",
+    "options": {
+      "A": "a++ 先使用再递增，++a 先递增再使用",
+      "B": "a++ 先递增再使用，++a 先使用再递增",
+      "C": "两者没有区别",
+      "D": "a++ 仅在循环中有效，++a 不适用于循环"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-150",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint a = 10;\nint b = 20; \na += b;printf(\"%d\", a);",
+    "options": {
+      "A": "30",
+      "B": "10",
+      "C": "20",
+      "D": "编译错误"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-151",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，void * 类型的指针可以指向：",
+    "options": {
+      "A": "任何类型的对象",
+      "B": "仅指向int类型的对象",
+      "C": "仅指向char类型的对象",
+      "D": "仅指向float类型的对象"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-152",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码段输出的是什么？\nint a = 5;\nint b = 10;\nprintf(\"%d\", a == b);",
+    "options": {
+      "A": "1",
+      "B": "0",
+      "C": "5",
+      "D": "10"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-153",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个运算符用于条件判断？",
+    "options": {
+      "A": "&&",
+      "B": "||",
+      "C": "!",
+      "D": "以上都对"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-154",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项可以用于比较两个字符串是否相等？",
+    "options": {
+      "A": "strcmp()",
+      "B": "strncmp()",
+      "C": "strcomp()",
+      "D": "strcmp_equal()"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-155",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面代码的输出是什么？\nint x = 5, y = 10;\nprintf(\"%d\", x > y || y > 5);",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "5",
+      "D": "编译错误"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-156",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项用于在for循环中跳过当前循环的剩余部分？",
+    "options": {
+      "A": "exit",
+      "B": "continue",
+      "C": "break",
+      "D": "return"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-157",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个函数用于将一个字符串复制到另一个字符串？",
+    "options": {
+      "A": "strcopy()",
+      "B": "strncpy()",
+      "C": "strcpy()",
+      "D": "strcat()"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-158",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪种方式声明了一个包含10个整数的数组？",
+    "options": {
+      "A": "int arr[10];",
+      "B": "int arr(10);",
+      "C": "int arr{10};",
+      "D": "int[10] arr;"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-159",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面哪项代码可以正确地释放动态分配的内存？\nint *ptr = malloc(sizeof(int) * 10);",
+    "options": {
+      "A": "free(ptr)",
+      "B": "delete(ptr)",
+      "C": "dispose(ptr)",
+      "D": "ptr = NULL"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-160",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码输出的是什么？\nint arr[] = {1, 2, 3, 4};\nprintf(\"%d\", arr[3]);",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-161",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint a = 5;\nprintf(\"%d\", ++a * 2);",
+    "options": {
+      "A": "10",
+      "B": "12",
+      "C": "11",
+      "D": "6"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-162",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，以下哪个函数用于将字符串连接到另一个字符串的末尾？",
+    "options": {
+      "A": "strcat()",
+      "B": "strcpy()",
+      "C": "strlen()",
+      "D": "strcmp()"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-163",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码会输出什么？\nint a = 5;\nint b = 3;\nprintf(\"%d\", a / b);",
+    "options": {
+      "A": "1.6666",
+      "B": "1",
+      "C": "2",
+      "D": "1.0"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-164",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，下列运算符里，优先级最低的是（）。",
+    "options": {
+      "A": "乘法运算符 *",
+      "B": "前置自增 ++",
+      "C": "括号 （）",
+      "D": "按位与运算符 &"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-165",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个是合法的for循环语法？",
+    "options": {
+      "A": "for (int i = 0; i < 10; i++)",
+      "B": "for int i = 0 to 10; i++",
+      "C": "for (i = 0; i < 10)",
+      "D": "for (int i = 0 i < 10; i++)"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-166",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列代码片段的输出是什么？\nint a = 5;\nint b = 10;\nprintf(\"%d\", b -= a);",
+    "options": {
+      "A": "5",
+      "B": "10",
+      "C": "15",
+      "D": "20"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-167",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，数组名通常表示",
+    "options": {
+      "A": "数组的最后一个元素",
+      "B": "数组的地址",
+      "C": "数组的元素个数",
+      "D": "数组的大小"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-168",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个语句正确地创建一个结构体变量？",
+    "options": {
+      "A": "struct person p;",
+      "B": "person struct p;",
+      "C": "struct person = p;",
+      "D": "struct p person;"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-169",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码会导致什么问题？\nint arr[5] = {1, 2, 3};\nprintf(\"%d\", arr[4]);",
+    "options": {
+      "A": "输出 0",
+      "B": "输出 1",
+      "C": "输出 垃圾值",
+      "D": "编译错误"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-170",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，如何声明一个指向整数的指针？",
+    "options": {
+      "A": "int *ptr;",
+      "B": "ptr int;",
+      "C": "int &ptr;",
+      "D": "ptr *int;"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-171",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项正确表示一个指向函数的指针声明？",
+    "options": {
+      "A": "int *func(int, int);",
+      "B": "int (*func)(int, int);",
+      "C": "int func(*int, *int);",
+      "D": "int func(int, int) *;"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-172",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint a = 10;\nint b = 5;\nprintf(\"%d\", a > b ? a : b);",
+    "options": {
+      "A": "10",
+      "B": "5",
+      "C": "15",
+      "D": "0"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-173",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，以下哪个函数用于从标准输入读取一个字符串？",
+    "options": {
+      "A": "scanf()",
+      "B": "getchar()",
+      "C": "fgets()",
+      "D": "getch()"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-174",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个选项是合法的C语言结构体定义？",
+    "options": {
+      "A": "struct person {int age; char name[30];};",
+      "B": "struct person (int age, char name[30]);",
+      "C": "struct person {int age, name[30]};",
+      "D": "struct {int age, name[30]};"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-175",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码中，sizeof 运算符的作用是什么？\nint arr[10];\nprintf(\"%lu\", sizeof(arr));",
+    "options": {
+      "A": "返回数组的第一个元素的大小",
+      "B": "返回数组所占的内存空间大小",
+      "C": "返回数组的元素个数",
+      "D": "返回数组的最大元素"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-176",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码中，return 0; 表示什么？\nint main() \n{   \n return 0; \n}",
+    "options": {
+      "A": "表示程序执行成功并退出",
+      "B": "表示程序执行失败并退出",
+      "C": "表示程序开始执行",
+      "D": "表示程序进入无限循环"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-177",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，NULL 宏通常用于表示：",
+    "options": {
+      "A": "未初始化的变量",
+      "B": "0 值",
+      "C": "空指针",
+      "D": "数组末尾"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-178",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码段的输出是什么？\nint x = 3;\nint y = 4;\nprintf(\"%d\", x * y + x);",
+    "options": {
+      "A": "7",
+      "B": "12",
+      "C": "15",
+      "D": "10"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-179",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项会导致编译错误？\nint arr[5] = {1, 2, 3, 4, 5}; \narr[5] = 10;",
+    "options": {
+      "A": "数组越界",
+      "B": "数组初始化错误",
+      "C": "没有指针声明",
+      "D": "使用未声明的变量"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-180",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint a = 0;\nif (a) {    \n  printf(\"True\"); \n} else {    \n  printf(\"False\"); \n}",
+    "options": {
+      "A": "True",
+      "B": "False",
+      "C": "编译错误",
+      "D": "输出 0"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-181",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面哪个语句会导致指针访问错误？",
+    "options": {
+      "A": "int *ptr = NULL;",
+      "B": "int *ptr = &x;",
+      "C": "int *ptr = malloc(sizeof(int));",
+      "D": "*ptr = 10; （假设 ptr 是 NULL）"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-182",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面代码段中，sizeof(arr) 的值是多少？\nchar arr[39];\nprintf(\"%d\\n\", sizeof(arr));",
+    "options": {
+      "A": "10",
+      "B": "40",
+      "C": "10 字节",
+      "D": "4"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-183",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，if 语句的条件表达式必须是：",
+    "options": {
+      "A": "整型数值",
+      "B": "布尔值",
+      "C": "整型表达式，0 为 false，非零为 true",
+      "D": "字符型值"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-184",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项可以声明一个结构体类型的指针？",
+    "options": {
+      "A": "struct person *p;",
+      "B": "struct *person p;",
+      "C": "person *p;",
+      "D": "*struct person p;"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-185",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，exit() 函数用于：",
+    "options": {
+      "A": "结束当前函数",
+      "B": "退出整个程序",
+      "C": "退出当前循环",
+      "D": "跳出当前 if 语句"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-186",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项可以在C语言中声明一个常量？",
+    "options": {
+      "A": "const int x = 10;",
+      "B": "int x = const 10;",
+      "C": "const x = 10;",
+      "D": "define int x 10;"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-187",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码输出是什么？\nint a = 5;\nint b = 5;\nprintf(\"%d\", a == b);",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "编译错误",
+      "D": "5"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-188",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint a = 5;\nint b = 5; \na++; \nb--;\nprintf(\"%d %d\", a, b);",
+    "options": {
+      "A": "6 5",
+      "B": "5 6",
+      "C": "6 4",
+      "D": "5 4"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-189",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪种语法用于定义一个函数指针？",
+    "options": {
+      "A": "int *f(int, int);",
+      "B": "int (*f)(int, int);",
+      "C": "int f* (int, int);",
+      "D": "int (*f) = (int, int);"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-190",
+    "subject": "C语言",
+    "type": "single",
+    "question": "void类型指针用于：",
+    "options": {
+      "A": "声明一个无返回值的函数",
+      "B": "声明一个没有类型的指针",
+      "C": "声明一个空的数组",
+      "D": "声明一个返回void的函数指针"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-191",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，以下哪个运算符用于按位取反？",
+    "options": {
+      "A": "&",
+      "B": "|",
+      "C": "~",
+      "D": "^"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-192",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下面哪个选项将返回一个字符串的长度？",
+    "options": {
+      "A": "strlen()",
+      "B": "sizeof()",
+      "C": "strcat()",
+      "D": "strcmp()"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-193",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码会导致什么结果？\nint x = 10;int y = 3;printf(\"%d\", x % y);",
+    "options": {
+      "A": "3",
+      "B": "1",
+      "C": "10",
+      "D": "0"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-194",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，scanf() 函数返回值表示：",
+    "options": {
+      "A": "输入的字符个数",
+      "B": "输入的字节数",
+      "C": "成功读取的输入项数",
+      "D": "输入的最大值"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-195",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项是正确的 do-while 循环语法？",
+    "options": {
+      "A": "do { } while (condition);",
+      "B": "do (condition) { } while;",
+      "C": "while (condition) do { };",
+      "D": "do { } until (condition);"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-196",
+    "subject": "C语言",
+    "type": "single",
+    "question": "下列哪个选项是合法的C语言结构体成员声明？",
+    "options": {
+      "A": "struct person {int age; char name[30];};",
+      "B": "struct person {int age, name[30]};",
+      "C": "struct person {age int, name[30]};",
+      "D": "struct person {int age name[30];};"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  },
+  {
+    "id": "c-single-197",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下代码的输出是什么？\nint arr[] = {1, 2, 3};\nint *ptr = arr;\nprintf(\"%d\", *(ptr + 1));",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "编译错误"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "original": [
+      "B"
+    ]
+  },
+  {
+    "id": "c-single-198",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，char 类型的变量占用多少字节？",
+    "options": {
+      "A": "1 字节",
+      "B": "2 字节",
+      "C": "4 字节",
+      "D": "8 字节"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "C"
+    ]
+  },
+  {
+    "id": "c-single-199",
+    "subject": "C语言",
+    "type": "single",
+    "question": "以下哪个选项声明了一个包含10个元素的数组？",
+    "options": {
+      "A": "int arr[] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};",
+      "B": "int arr[10];",
+      "C": "int arr[10] = {0,};",
+      "D": "以上都正确"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "original": [
+      "D"
+    ]
+  },
+  {
+    "id": "c-single-200",
+    "subject": "C语言",
+    "type": "single",
+    "question": "在C语言中，goto 语句的用途是什么？",
+    "options": {
+      "A": "跳转到指定的标签",
+      "B": "退出当前循环",
+      "C": "跳出当前函数",
+      "D": "继续执行当前循环"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "original": [
+      "A"
+    ]
+  }
+]
